@@ -13,6 +13,8 @@ Vault CMS lets you use [Obsidian](https://obsidian.md) as a content management s
 
 **Using an AI agent?** Vault CMS ships an [MCP server](/get-started/mcp-server/) so Claude Code, Cursor, Claude Desktop, and other agents can install and configure it for you with a single sentence.
 
+**Rather not use Obsidian?** [Zeku](https://zeku.dev) is a separate writing app for Astro sites from the same developer, paid with a 14-day free trial. It works on the same project as Vault CMS, so you can use either one or both. See the [FAQ](/troubleshooting/faq/#do-i-need-obsidian).
+
 **Community:** [Discord](https://discord.gg/gyrNHAwHK8)
 
 ## Setup walkthrough
