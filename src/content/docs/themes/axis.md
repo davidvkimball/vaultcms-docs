@@ -9,7 +9,7 @@ sidebar:
 **Axis** is a premium Astro theme designed for personal publishing. It ships with a dedicated Obsidian settings plugin so you can configure your entire site from inside Obsidian without editing config files.
 
 - [Live demo](https://astro-axis.netlify.app)
-- [Purchase Axis ($49)](https://store.davidvkimball.com/checkout/buy/b942a935-bc8b-4389-a50a-c8aada83002f)
+- [Purchase Axis ($49)](https://buy.stripe.com/cNi4gy9lAd51bzB0Gg33W01)
 
 ## What's Included
 
