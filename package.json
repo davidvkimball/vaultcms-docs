@@ -21,5 +21,8 @@
     "astro": "7.5.0",
     "rehype-external-links": "^3.0.0",
     "sharp": "^0.34.2"
+  },
+  "devDependencies": {
+    "@netlify/edge-functions": "4.0.4"
   }
 }

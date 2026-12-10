@@ -9,7 +9,7 @@
  * markdown response.
  */
 
-import type { Context } from 'https://edge.netlify.com';
+import type { Context } from '@netlify/edge-functions';
 
 const DOCS_PREFIXES = ['/guides/', '/concepts/', '/themes/', '/plugins/'];
 
