@@ -18,11 +18,19 @@ Using Claude Code, Cursor, or Claude Desktop? Skip the CLI and let your AI agent
 ## Prerequisites
 
 - **[Astro](https://astro.build/)** project (see [themes](https://astro.build/themes))
-- **[Obsidian](https://obsidian.md)** (desktop)
+- **[Obsidian](https://obsidian.md)** (desktop), **1.16 or later** recommended. See [Obsidian version](#obsidian-version).
 - **[Git](https://git-scm.com/)**: for publishing from Obsidian and normal project version control
 - **[Node.js](https://nodejs.org/)** (optional): **20 or later**. Needed only for the CLI installation. [Manual installation](#manual-installation) gives the same result without Node.
 
 Vault CMS itself doesn't need Node.js. Your host (Netlify, Vercel, Cloudflare) builds the site when you publish, so Node on your own computer is only for previewing the site locally or running the CLI.
+
+## Obsidian version
+
+Vault CMS is set up for Obsidian 1.16 or later. Obsidian 1.16 renames, moves, and nests tags on its own, so Vault CMS no longer includes the Tag Wrangler plugin. The bundled plugins are also updated for the buttons that Obsidian 1.16 changed.
+
+If automatic updates are turned off, you might be on an older version without knowing it. To check, open **Settings > General** in Obsidian, look at the version number, and select **Check for updates**.
+
+If you'd rather stay on an older version, Vault CMS still works, but you can't rename a tag across the vault without a plugin. Install [Tag Wrangler](https://github.com/pjeby/tag-wrangler) from **Settings > Community plugins** to get that back.
 
 ## CLI installation
 
