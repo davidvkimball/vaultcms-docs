@@ -92,3 +92,15 @@
   from = "/guides/troubleshooting-faq/"
   to = "/troubleshooting/faq/"
   status = 301
+
+# Obsidian 1.16 renames and nests tags natively, so the Tag Wrangler page was retired.
+
+[[redirects]]
+  from = "/plugins/tag-wrangler"
+  to = "/guides/writing-content/"
+  status = 301
+
+[[redirects]]
+  from = "/plugins/tag-wrangler/"
+  to = "/guides/writing-content/"
+  status = 301

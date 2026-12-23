@@ -37,7 +37,7 @@ In edit mode, the [Editing Toolbar](/plugins/editing-toolbar/) offers bold, ital
 
 ## Tags
 
-Tags live in the properties panel. Use [Tag Wrangler](/plugins/tag-wrangler/) to rename or merge tags across the vault. In frontmatter: `tags: [astro, tutorial]`.
+Tags live in the properties panel. To rename or nest a tag across the vault, right-click it in the Tags view and choose **Rename** or **Move to...**, or drag one tag onto another. In frontmatter: `tags: [astro, tutorial]`.
 
 ## Markdown links
 
